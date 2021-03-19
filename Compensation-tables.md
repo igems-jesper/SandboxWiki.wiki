@@ -3,8 +3,8 @@ Compensation files are used to correct for machine deviations.
 One or two axis can be used as input axes, and up to three axes can be the output axes.  
 The input axis can be the same as the output axis.  
 Compensation files have the file extension .icf  
-After a compensation file has been created it needs to be loaded in machine.ini file.
-.icf files should be placed in the same folder as machine.ini. (Usually something like: C:\ProgramData\IGEMSCNC)
+After a compensation file has been created it needs to be loaded in machine.ini file.  
+.icf files should be placed in the same folder as machine.ini. (Usually something like: C:\ProgramData\IGEMSCNC)  
 
 ## Example
 A compensation file can look like this. Comments ; is not included in real file.
