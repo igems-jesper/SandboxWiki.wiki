@@ -10,7 +10,7 @@ MotorIndices=-1
 </pre>
 
 
-4 settings are used:
+For the 5-axis kinematic four settings are used:
 * MajorAxis - A 3D point (X, Y, Z)
 * MajorAxisOrigin - A 3D vector (X, Y, Z)
 * MinorAxis - A 3D point (X, Y, Z)
