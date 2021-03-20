@@ -1,0 +1,20 @@
+The kinematic is defined per cutting head.  
+The kinematic consists of two rotating axes.
+The major axis is mounted on the Z-axis. Its axis designator letter is A.
+The minor axis is mounted on the major axis. Its axis designator letter is B.
+
+
+4 settings are used:
+* MajorAxis - A 3D point (X, Y, Z)
+* MajorAxisOrigin - A 3D vector (X, Y, Z)
+* MinorAxis - A 3D point (X, Y, Z)
+* MinorAxisOrigin - A 3D vector (X, Y, Z)
+
+Here's an example from machine.ini
+<pre>
+[head0]
+MajorAxis=0,-0.90631,-0.42262
+MajorAxisOrigin=0,0,0
+MinorAxis=1,0,0
+MinorAxisOrigin=0,0,0
+</pre>
