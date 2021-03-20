@@ -1,3 +1,4 @@
+## General
 The kinematic is defined per cutting head.  
 The kinematic consists of two rotating axes.
 The major axis is mounted on the Z-axis. Its axis designator letter is A.
@@ -13,6 +14,17 @@ The minor axis is mounted on the major axis. Its axis designator letter is B.
 Here's an example from machine.ini
 <pre>
 [head0]
+MajorAxis=0,-0.90631,-0.42262
+MajorAxisOrigin=0,0,0
+MinorAxis=1,0,0
+MinorAxisOrigin=0,0,0
+</pre>
+
+
+## Common kinematics
+Here's some settings showing commonly used 5 axis kinematics.  
+### IGEMS Tilter
+<pre>
 MajorAxis=0,-0.90631,-0.42262
 MajorAxisOrigin=0,0,0
 MinorAxis=1,0,0
