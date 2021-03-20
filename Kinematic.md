@@ -1,7 +1,7 @@
 ## General
 The kinematic is defined per cutting head.  
-The kinematic consists of two rotating axes.
-The major axis is mounted on the Z-axis. Its axis designator letter is A.
+The kinematic consists of two rotating axes: major axis and minor axis.  
+The major axis is mounted on the Z-axis. Its axis designator letter is A.  
 The minor axis is mounted on the major axis. Its axis designator letter is B.
 
 
