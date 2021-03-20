@@ -1,8 +1,13 @@
 ## General
-The kinematic is defined per cutting head.  
 The kinematic consists of two rotating axes: major axis and minor axis.  
 The major axis is mounted on the Z-axis. Its axis designator letter is A.  
 The minor axis is mounted on the major axis. Its axis designator letter is B.
+
+If you don't have a 5-axis kinematic mounted set the 'MotorIndices' of the A-axis and the 'MotorIndices' of the B-axis to '-1'.  
+<pre>
+[aaxis]
+MotorIndices=-1
+</pre>
 
 
 4 settings are used:
