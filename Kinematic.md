@@ -23,14 +23,19 @@ If you don't have a 5-axis kinematic mounted set the 'MotorIndices' of the A-axi
 <pre>
 [aaxis]
 MotorIndices=-1
+...
+...
+...
+[baxis]
+MotorIndices=-1
 </pre>
 
 ## Common kinematics
 Here's some settings showing commonly used 5 axis kinematics.  
 ### IGEMS Tilter
 <pre>
-MajorAxis=
-MajorAxisOrigin=
-MinorAxis=
-MinorAxisOrigin=
+MajorAxis=0,0.90631,0.42262
+MajorAxisOrigin=0,0,0
+MinorAxis=1,0,0
+MinorAxisOrigin=0,0,0
 </pre>
